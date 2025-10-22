@@ -1,0 +1,5 @@
+mysql-connector-python
+fastapi[all]
+uvicorn
+pymongo[srv]
+python-dotenv
